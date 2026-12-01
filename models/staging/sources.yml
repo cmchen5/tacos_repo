@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: raw
+    database: tacos
+    schema: raw
+    description: Raw data from Salesforce and Square
+    tables:
+      - name: customers
+        description: Salesforce customer records
+      - name: trucks
+        description: Salesforce truck records
+      - name: orders
+        description: Square order records
