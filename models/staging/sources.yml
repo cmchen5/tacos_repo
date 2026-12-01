@@ -1,14 +1,20 @@
 version: 2
 
 sources:
-  - name: raw
+  - name: salesforce
+    description: This is data from our enterprise Salesforce instance.
     database: tacos
     schema: raw
-    description: Raw data from Salesforce and Square
     tables:
-      - name: customers
-        description: Salesforce customer records
       - name: trucks
-        description: Salesforce truck records
+        description: Each record represents a different vehicle in our fleet.
+      - name: customers
+        description: Each record represents a different customer in our loyalty program.
+
+  - name: square
+    description: This is data from our point-of-sale system.
+    database: tacos
+    schema: raw
+    tables:
       - name: orders
-        description: Square order records
+        description: Each record represents a different food truck order.
